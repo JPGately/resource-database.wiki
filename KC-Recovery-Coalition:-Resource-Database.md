@@ -1,4 +1,4 @@
-**Project Title:** Substance Use Disorder Recovery Resource Database
+**Project Title:** KC Recovery Coalition: Substance Use Disorder(SUD) Resource Database
 
 **Project Champions:** Michael Liimatta-KC Recovery Coalition Treasurer, Dale Gray-First Call Technology Lead, Ken Vick-Midwest Comprehensive Health Services, John Maynie III-Kansas City Municipal Drug Court Coordinator
 
