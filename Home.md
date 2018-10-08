@@ -12,7 +12,7 @@ Whether used by a probation officer, patient advocate, or counselor; the databas
 **Additional Opportunities:** Upon meeting with agencies operating in varying scopes, I received conflicting feedback about availability of inpatient programs which is why I suggest including the toggles in the first iteration, but initially disabling them. If it is apparent that there is a perpetual waiting list for inpatient/transitional housing, an applicant screening portal would prove to be a useful function. Clients would be able to submit their housing application at a single source and could be notified of a vacancy at any participating agency as availability arises. This would eliminate the need for an individual to apply for the same service across multiple agencies. However there would need to be a disclosure agreement in the application as patient demographic information is protected by HIPAA. Also, metrics tracking would prove a useful tool in exposing the gaps in recovery resources and aid in the development of future programs to meet the community needs.
 
 **Project Roles:**
-Project Lead/Manager-match individuals to the appropriate task given their skillset, develop/maintain project schedule
-Designers-establish framework of design, outline navigation, determine presentation of information, incorporate KC Recovery Coaltion design elements 
-Data Entry-collect and arrange agency information in a spreadsheet
+Project Lead/Manager-match individuals to the appropriate task given their skillset and develop/maintain project schedule;
+Designers-establish framework of design, outline navigation, determine presentation of information, incorporate KC Recovery Coaltion design elements; 
+Data Entry-collect and arrange agency information in a spreadsheet;
 Programmers-generate the code
